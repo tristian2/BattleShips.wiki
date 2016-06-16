@@ -1,1 +1,3 @@
-Welcome to the BattleShips wiki!![](![alt tag](/master/img/battleshipsoutput.png))
+Welcome to the BattleShips wiki!!
+
+(![alt tag](../../../img/battleshipsoutput.png))
