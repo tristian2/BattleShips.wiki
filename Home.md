@@ -1,3 +1,3 @@
 Welcome to the BattleShips wiki!!
 
-(![alt tag](../../../img/battleshipsoutput.png))
+(![alt tag](https://raw.githubusercontent.com/tristian2/BattleShips/master/img/battleshipsoutput.png))
